@@ -1,0 +1,43 @@
+# Oorka
+
+> A Uniswap v4 hook where the curator seat is earned on-chain: curators compete on real fees and the winner runs the vault.
+
+## Docs
+
+- [Introduction](/index): Oorka is a Uniswap v4 hook where curators compete on real fees and the winner runs the vault. No vote, no trust.
+- [Quickstart](/getting-started/quickstart): Try Oorka on the live testnet in two minutes, or run the whole world locally with one command.
+- [Live deployment](/getting-started/live-deployment): Every contract Oorka runs on Unichain Sepolia and Reactive Lasna, and how the live world is set up.
+- [User guide](/getting-started/user-guide): What depositors, curators and traders do in Oorka, step by step.
+- [Architecture](/protocol/architecture): How OorkaHook, the v4 PoolManager, the Reactive keeper and the app fit together.
+- [Epoch lifecycle](/protocol/epoch-lifecycle): Everything that happens in one epoch, from declaring a range to the vault moving.
+- [Probe positions](/protocol/probes): How a dust position makes Uniswap v4 measure a range nobody has capital in.
+- [Paper NAV](/protocol/paper-nav): How each curator's strategy is turned into a 1,000-unit portfolio marked to market on real data.
+- [Prices and settlement](/protocol/settlement): The two prices the hook builds from its own pool, and why settlement uses a time-weighted one.
+- [Takeover and the vault](/protocol/takeover-and-vault): How the seat changes hands, what happens to bonds, and how the vault's real liquidity follows.
+- [Benchmark and performance fee](/protocol/benchmark-and-fees): The passive reference that answers the depositor's real question, and the fee that only pays for beating it.
+- [Threat model](/security/threat-model): Every attack considered against Oorka, and the defence in code.
+- [Price integrity](/security/price-integrity): Why price manipulation can't buy the seat or sandwich the vault.
+- [Known limitations](/security/known-limitations): What Oorka doesn't solve yet, said out loud, and how a production version would.
+- [Reactive keeper](/keeper/overview): How epochs settle on time with nobody watching, using Reactive Network CRON.
+- [Oorka Pulse](/keeper/pulse): Event-driven settlement: the first swap after an epoch ends triggers settlement within seconds, and deferred vault moves finish on the next honest block.
+- [Callback flow](/keeper/callback-flow): Step by step: from a CRON tick on Reactive Lasna to a settled epoch on Unichain.
+- [Deploy the keeper](/keeper/deploy): Deploy OorkaReactive on Reactive Lasna and OorkaKeeper next to your hook.
+- [Funding and operations](/keeper/operations): Keep the keeper funded, check its health, pause and resume it.
+- [Contracts overview](/contracts/overview): The three Oorka contracts, what each one owns, and who may call what.
+- [OorkaHook](/contracts/oorka-hook): Function reference for the hook, the vault and the curator registry.
+- [Events and errors](/contracts/events-and-errors): Everything OorkaHook emits and every custom error it can revert with.
+- [Configuration](/contracts/configuration): Constructor parameters, constants and the values used on testnet.
+- [OorkaReactive](/contracts/oorka-reactive): The CRON subscriber that runs on Reactive Network.
+- [OorkaPulse](/contracts/oorka-pulse): Reference for the event-driven reactive contract.
+- [OorkaKeeper](/contracts/oorka-keeper): The callback receiver that settles epochs on the hook's chain.
+- [Addresses](/contracts/addresses): Every deployed contract and external dependency.
+- [The app](/app/overview): Pages, data flow and modes of the Oorka web app.
+- [Market maker](/app/market-maker): The scheduled trader that keeps the public pool moving so curators have real swaps to be scored on.
+- [Repository](/development/repository): Where everything lives in the Oorka repo.
+- [Local setup](/development/local-setup): Run the full Oorka world on your machine.
+- [Testing](/development/testing): 61 tests and 5 invariants: what each one proves.
+- [CI and workflows](/development/ci): The three GitHub Actions workflows and what they produce.
+- [Deploying](/development/deploying): Deploy your own Oorka world on a testnet with a v4 PoolManager.
+- [FAQ](/resources/faq): Short answers to common questions.
+- [Glossary](/resources/glossary): Terms used across Oorka.
+- [Credits](/resources/credits): What Oorka builds on.

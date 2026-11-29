@@ -1,0 +1,1 @@
+import{a as e}from"./rolldown-runtime-BWaJ3C7D.js";import{Yt as t}from"./index-DRtgRAQX.js";import{Z as n,na as r}from"./initial-vendor-CI7UDyFv.js";import{t as i}from"./themes-CCYFitrM.js";var a=e(r(),1),o=({request:e})=>{let r=t();return(0,a.jsx)(n.Code,{code:e.code,language:e.language,lines:e.lines,themes:i(r)})};export{o as ClientCode};

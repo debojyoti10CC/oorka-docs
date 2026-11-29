@@ -1,0 +1,1 @@
+import{mi as e}from"./index-C3SRNHPh.js";var t=e(`ChevronLeftIcon`,[[`path`,{d:`M11.5 15.25L5.25 9L11.5 2.75`,stroke:`currentColor`}]],`outlined`),n=e(`ChevronRightIcon`,[[`path`,{d:`M6.5 2.75L12.75 9L6.5 15.25`,stroke:`currentColor`}]],`outlined`),r=e(`VShapedArrowRightIcon`,[[`path`,{d:`M7.5 2.75L11.75 9L7.5 15.25`,stroke:`currentColor`}]],`outlined`);export{n,t as r,r as t};
